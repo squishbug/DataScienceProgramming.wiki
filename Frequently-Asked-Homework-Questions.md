@@ -12,3 +12,8 @@
 
 3. How do I submit my assignment?
    * To submit, just place all files in the HW?? (HW01, HW02, etc) directory under MSA8010F17/[this weeks class]/ in your cloned github repository on the cluster. The full file path will look something like /home/[your username]/[maybe some other stuff]/MSA8010F17/[this weeks class]/HW[week number]/[your files go here]. 
+
+4. How do I check my grade?
+   * To check your grade, open a terminal on the cluster and use the "homework" command. For example, to check your grade on homework 1, you would type:  
+`homework MSA8010F17 HW01`  
+in the command prompt. Note: you may have to change the class name in the command from MSA8010F17 to the folder name where the "DataScienceProgramming" git repository was created.
