@@ -1,5 +1,7 @@
 # Welcome to the DataScienceProgramming wiki!
 
+See [here](https://github.com/squishbug/DataScienceProgramming/wiki/Frequently-Asked-Homework-Questions) for commonly asked homework questions, including questions on submitting and grading assignments. 
+
 ### Homework 2
 See [here](https://github.com/squishbug/DataScienceProgramming/wiki/Homework-2-Questions) for HW2 questions that someone has already asked.
 
