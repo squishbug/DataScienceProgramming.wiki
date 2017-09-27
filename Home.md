@@ -12,5 +12,9 @@ See [here](https://github.com/squishbug/DataScienceProgramming/wiki/Homework-3-Q
 ### Homework 4
 Due date: 9/29/2017
 
+See [here](https://github.com/squishbug/DataScienceProgramming/wiki/Homework-4-questions) for HW4 questions that someone has already asked.
+
 ### Homework 5
 Due date: 10/06/2017
+
+See [here](https://github.com/squishbug/DataScienceProgramming/wiki/Homework-5-questions) for HW5 questions that someone has already asked.
