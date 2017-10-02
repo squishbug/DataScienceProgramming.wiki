@@ -14,4 +14,4 @@ Again, that is correct, and has been changed in the updated HW file.
 
 ### Do we have to return 4 columns in total  namely JobTitle, NumberOf Employees, Average vacation hours, average vacation days for each job title?
 
-Nope, days is a typo! Please return 3 columns: JobTitle, NumberOf Employees, Average vacation hours.
+Nope, days is a typo! Please return 3 columns: JobTitle, NumberOfEmployees, MeanVacationHours. 
